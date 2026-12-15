@@ -162,6 +162,9 @@ This should cause the adapter to crash and the exception to be shown in the sent
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+- (@GermanBluefox) Limited `@opentelemetry/api` to `<1.10.0` and `@opentelemetry/instrumentation` to `<0.300.0`, the same ranges as `@sentry/node` 10.78. With the open ranges npm installed `@opentelemetry/api` 1.10.0 next to 1.9.1, and every npm install in the ioBroker directory warned `ERESOLVE overriding peer dependency`, because `@opentelemetry/sdk-trace-base` 2.x accepts only versions below 1.10.0
+
 ### 3.2.1 (2026-09-16)
 - (@GermanBluefox) Added the OpenTelemetry packages as direct dependencies, as `@sentry/node-core` declares them only as optional peer dependencies and npm does not necessarily install them
 - (@GermanBluefox) The plugin now only disables the error reporting with a warning instead of crashing the adapter if `@sentry/node` or one of its dependencies cannot be resolved because of an incomplete npm installation
