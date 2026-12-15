@@ -15,3 +15,11 @@ updates:
       timezone: Europe/Berlin
     open-pull-requests-limit: 20
     versioning-strategy: increase
+    ignore:
+      # @opentelemetry/sdk-trace-base 2.x, @opentelemetry/core 2.x and @sentry/node 10 accept only
+      # @opentelemetry/api <1.10.0, and instrumentation 0.300+ requires >=1.10.0 (#398).
+      # Remove both once the OpenTelemetry SDK and Sentry support API 1.10.
+      - dependency-name: "@opentelemetry/api"
+        versions: [">=1.10.0"]
+      - dependency-name: "@opentelemetry/instrumentation"
+        versions: [">=0.300.0"]
