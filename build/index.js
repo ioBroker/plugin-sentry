@@ -151,7 +151,10 @@ class SentryPlugin extends plugin_base_1.PluginBase {
         this.Sentry.init({
             release: `${this.parentPackage.name}@${this.parentPackage.version}`,
             dsn: pluginConfig.dsn,
-            integrations: [
+            // A function and not a list: a list is only added to the default integrations, so `ProcessSession`
+            // stayed active and sent a session in addition to every reported error.
+            integrations: defaultIntegrations => [
+                ...defaultIntegrations.filter(integration => integration.name !== 'ProcessSession'),
                 this.Sentry.dedupeIntegration(),
                 this.Sentry.httpIntegration({
                     trackIncomingRequestsAsSessions: false, // default: true

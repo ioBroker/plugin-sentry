@@ -162,6 +162,9 @@ This should cause the adapter to crash and the exception to be shown in the sent
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+- (@GermanBluefox) Fixed: a session was still sent to Sentry with every reported error, only the errors are sent now
+
 ### 3.2.2 (2026-12-15)
 - (@GermanBluefox) Limited `@opentelemetry/api` to `<1.10.0` and `@opentelemetry/instrumentation` to `<0.300.0`, the same ranges as `@sentry/node` 10.78. With the open ranges npm installed `@opentelemetry/api` 1.10.0 next to 1.9.1, and every npm install in the ioBroker directory warned `ERESOLVE overriding peer dependency`, because `@opentelemetry/sdk-trace-base` 2.x accepts only versions below 1.10.0
 
