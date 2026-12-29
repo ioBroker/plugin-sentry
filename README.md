@@ -162,7 +162,7 @@ This should cause the adapter to crash and the exception to be shown in the sent
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 3.2.3 (2026-12-29)
 - (@GermanBluefox) Fixed: a session was still sent to Sentry with every reported error, only the errors are sent now
 
 ### 3.2.2 (2026-12-15)
