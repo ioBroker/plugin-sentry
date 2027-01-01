@@ -60,6 +60,6 @@
     "@types/node": "^20.19.43",
     "baseline-browser-mapping": "^2.11.40",
     "rimraf": "^6.1.4",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
